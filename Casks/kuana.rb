@@ -4,8 +4,8 @@
 # (Casks/kuana.rb) with each release's version and the SHA-256 of its macOS zip,
 # so edit it here, not in the tap.
 cask "kuana" do
-  version "0.5.0"
-  sha256 "f4acc12a376cfe90d098182e41d61319da8222c50595002cbd4f2c6627384a51"
+  version "0.6.0"
+  sha256 "c2f4279346271633d87cda4e89cd45d7ec9e985cdc0ae3193703f2380347e5f2"
 
   url "https://github.com/berkayakin/kuana-editor/releases/download/v#{version}/Kuana-#{version}-macos.zip"
   name "Kuana"
